@@ -1,0 +1,66 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{11111111-1111-1111-1111-111111111111}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{22222222-2222-2222-2222-222222222222}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FusionIntelligence.Delivery.Domain", "src\FusionIntelligence.Delivery.Domain\FusionIntelligence.Delivery.Domain.csproj", "{0354767D-AB6E-52EA-8A39-CBA376DAF9F9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FusionIntelligence.Delivery.Application", "src\FusionIntelligence.Delivery.Application\FusionIntelligence.Delivery.Application.csproj", "{9F272B68-D55A-524D-85F6-8EA4B8B474C9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FusionIntelligence.Delivery.Infrastructure", "src\FusionIntelligence.Delivery.Infrastructure\FusionIntelligence.Delivery.Infrastructure.csproj", "{FFD72553-644B-56BC-82DE-8041CB972EB5}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FusionIntelligence.Delivery.Api", "src\FusionIntelligence.Delivery.Api\FusionIntelligence.Delivery.Api.csproj", "{01B9C7DE-0161-5548-887C-B95C4FF80CBF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FusionIntelligence.Delivery.UnitTests", "tests\FusionIntelligence.Delivery.UnitTests\FusionIntelligence.Delivery.UnitTests.csproj", "{991F431C-E664-5A1F-8846-11D1169EE8D8}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FusionIntelligence.Delivery.IntegrationTests", "tests\FusionIntelligence.Delivery.IntegrationTests\FusionIntelligence.Delivery.IntegrationTests.csproj", "{FC45895E-0140-53BA-BB39-74039DDFA275}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0354767D-AB6E-52EA-8A39-CBA376DAF9F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0354767D-AB6E-52EA-8A39-CBA376DAF9F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0354767D-AB6E-52EA-8A39-CBA376DAF9F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0354767D-AB6E-52EA-8A39-CBA376DAF9F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F272B68-D55A-524D-85F6-8EA4B8B474C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F272B68-D55A-524D-85F6-8EA4B8B474C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F272B68-D55A-524D-85F6-8EA4B8B474C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F272B68-D55A-524D-85F6-8EA4B8B474C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FFD72553-644B-56BC-82DE-8041CB972EB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFD72553-644B-56BC-82DE-8041CB972EB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFD72553-644B-56BC-82DE-8041CB972EB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFD72553-644B-56BC-82DE-8041CB972EB5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01B9C7DE-0161-5548-887C-B95C4FF80CBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01B9C7DE-0161-5548-887C-B95C4FF80CBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01B9C7DE-0161-5548-887C-B95C4FF80CBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01B9C7DE-0161-5548-887C-B95C4FF80CBF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{991F431C-E664-5A1F-8846-11D1169EE8D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{991F431C-E664-5A1F-8846-11D1169EE8D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{991F431C-E664-5A1F-8846-11D1169EE8D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{991F431C-E664-5A1F-8846-11D1169EE8D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC45895E-0140-53BA-BB39-74039DDFA275}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC45895E-0140-53BA-BB39-74039DDFA275}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC45895E-0140-53BA-BB39-74039DDFA275}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC45895E-0140-53BA-BB39-74039DDFA275}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0354767D-AB6E-52EA-8A39-CBA376DAF9F9} = {11111111-1111-1111-1111-111111111111}
+		{9F272B68-D55A-524D-85F6-8EA4B8B474C9} = {11111111-1111-1111-1111-111111111111}
+		{FFD72553-644B-56BC-82DE-8041CB972EB5} = {11111111-1111-1111-1111-111111111111}
+		{01B9C7DE-0161-5548-887C-B95C4FF80CBF} = {11111111-1111-1111-1111-111111111111}
+		{991F431C-E664-5A1F-8846-11D1169EE8D8} = {22222222-2222-2222-2222-222222222222}
+		{FC45895E-0140-53BA-BB39-74039DDFA275} = {22222222-2222-2222-2222-222222222222}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D5A8F7F3-C1B4-4B3D-8F7D-D3A2C7E0F001}
+	EndGlobalSection
+EndGlobal
